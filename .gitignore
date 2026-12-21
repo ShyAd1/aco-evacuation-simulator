@@ -1,0 +1,44 @@
+# Bytecode compilado / cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Extensiones C compiladas
+*.so
+
+# Distribución / empaquetado
+build/
+dist/
+*.egg-info/
+*.egg
+*.spec
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Caché de pruebas
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Caché de mypy / pyright
+.mypy_cache/
+.pyright
